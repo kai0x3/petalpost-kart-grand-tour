@@ -1,1 +1,1 @@
-[{"name":"1-grid.jpg","query":"?shot=start"},{"name":"2-race.jpg","query":"?shot=play"},{"name":"3-circuits.jpg","query":"?shot=cup"},{"name":"4-podium.jpg","query":"?shot=end"}]
+[{"name":"1-grid.jpg","query":"?shot=grid&seed=7"},{"name":"2-race.jpg","query":"?shot=race&seed=7"},{"name":"3-circuits.jpg","query":"?shot=circuits&seed=7"},{"name":"4-podium.jpg","query":"?shot=podium&seed=7"}]
