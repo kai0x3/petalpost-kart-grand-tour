@@ -40,3 +40,4 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # hand-in build
 ```
 
 Static files only, offline, desktop Chrome. Original art, names and music.
+Bank petals late for a bigger payout — but one spin wilts the whole chain.
